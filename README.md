@@ -16,3 +16,7 @@ Salary and tax data stay on your computer. Only your sign-in goes to the server.
 On Windows, if you see "Windows protected your PC", click **More info**, then **Run anyway**.
 
 `SHA256SUMS.txt` in each release lists the checksums of the files.
+
+## Licence
+
+Copyright (c) 2026 Saffeeq M P (Kerala Service). All rights reserved. The installers are free for personal and office use. Please do not redistribute, re-host or sell them; share the download page link instead.
